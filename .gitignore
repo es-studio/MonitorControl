@@ -1,0 +1,19 @@
+# Logs
+*.log
+monitor_brightness.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local / private
+*.local
+.env
+.env.*
